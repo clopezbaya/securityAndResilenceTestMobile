@@ -1,0 +1,18 @@
+{
+  "name": "mcp-mobile-wallet-standalone",
+  "version": "1.0.0",
+  "description": "Mobile Control Program - Security & Resilience Auditor",
+  "main": "index.js",
+  "scripts": {
+    "test": "mocha tests/**/*.test.js --timeout 400000 --exit"
+  },
+  "dependencies": {
+    "webdriver": "^8.38.2",
+    "appium": "^2.10.3",
+    "appium-uiautomator2-driver": "^3.7.7",
+    "chai": "^4.3.10",
+    "mocha": "^10.2.0",
+    "@google/generative-ai": "^0.11.4",
+    "dotenv": "^16.4.5"
+  }
+}

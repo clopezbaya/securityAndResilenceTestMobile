@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Local configuration and Secrets
+.env
+
+# Test Reports and Artifacts (Generated every run)
+reports/
+logs/
+
+# Android/System specific
+*.apk
+*.png
+.DS_Store
+Thumbs.db

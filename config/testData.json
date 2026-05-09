@@ -1,0 +1,9 @@
+{
+  "apkPath": "./app.apk",
+  "appPackage": "bo.com.yolopago.stage",
+  "appActivity": "bo.com.yolopago.MainActivity",
+  "username": "78027005",
+  "password": "2110",
+  "environment": "stage",
+  "sessionTimeoutMs": 60000
+}
